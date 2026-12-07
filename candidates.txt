@@ -1,0 +1,48 @@
+# GPS one-liner — candidates + duel (watcher run 2026-12-07 19:00 WIB)
+
+Brief: exactly one line of dialogue in the voice of a GPS unit speaking to a
+driver who is completely lost. Comedy from the situation, the calm chirpy nav
+voice, the confident wrong turn, the cheerful reroute. Plausible GPS phrasing,
+funny on first read. Field at discovery: ~983 entries, majority pattern =
+GPS admits it is guessing / invents a road ("turn onto the road I just
+invented", "guessing since the third petrol station", real-estate browsing).
+
+## Candidates (all one line, <=140 chars)
+
+1. Recalculating. In 400 metres, turn left onto a road I have just invented, then arrive somewhere neither of us recognises.
+2. You have reached your destination. It is a field. I have never been more confident about anything in my life.
+3. In 200 metres, turn right. I have no idea what is right there either, but the arrow looks very sure of itself.
+4. Rerouting. Your new destination is 'somewhere else'. Estimated arrival: eventually. Probably.
+5. I have recalculated your route 47 times. The good news is that we are now lost with tremendous precision.
+6. Turn left in 100 metres, then ask the cows. They live here. I am just visiting, same as you.
+7. You missed the exit. So did I. Let us pretend this lay-by was the plan all along.
+8. In 300 metres, take the third exit at the roundabout. There are only two exits. I am as surprised as you are.
+9. Signal lost. I will now navigate by vibes. First vibe: we should never have turned off the motorway.
+10. Your destination is on the left. So is your destination on the right. One of us is going to have to commit.
+
+## Duel (pairwise vs rubric: GPS voice / situation-driven / first-read landing / freshness vs field pattern)
+
+- #8 vs #2: #8 wins 3-1. Voice: #8 is a full nav instruction throughout; #2's
+  second half is a confession, less GPS-voiced. Freshness: third-of-two-exits
+  is a fresh concrete impossibility; wrong-destination arrival is a familiar
+  trope. Both land on first read; #8's deadpan "I am as surprised as you are"
+  keeps the chirpy voice to the last word.
+- #8 vs #6: #8 wins. #6 is charming but a GPS would not say "ask the cows";
+  #8 stays inside plausible GPS phrasing the whole line.
+- #8 vs #5: #8 wins. #5 ("lost with tremendous precision") is writerly and
+  meta; #8's joke lives in the instruction itself, not in commentary on it.
+- #8 vs #1: #8 wins. #1 copies the field's majority pattern (invented road)
+  almost verbatim — freshness fail per the Q-lift checklist.
+- #2 vs #5 (runner-up check): #2 wins on landing speed, but both lose to #8.
+
+## Winner: #8 (109 chars)
+
+"In 300 metres, take the third exit at the roundabout. There are only two
+exits. I am as surprised as you are."
+
+Rationale: pure GPS instruction format from first word to last; the turn is a
+count contradiction inside the instruction itself (no meta-commentary); the
+punchline stays in the chirpy deadpan voice; angle differs from the field's
+guessing/invented-road pattern. Gate: 1 line, 109 chars (<=140 self-check),
+ASCII only, no trailing whitespace. Verified by running main.py: /output/entry.txt
+is byte-identical to ENTRY, 109 chars, 1 line.
